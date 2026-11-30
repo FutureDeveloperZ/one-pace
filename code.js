@@ -110,7 +110,7 @@
         paceEpisodeCount: 3
       },
       "Wano (WIP)": {
-        paceEpisodeCount: 62
+        paceEpisodeCount: 63
       },
       "Egghead (WIP)": {
         paceEpisodeCount: 22
@@ -6929,17 +6929,32 @@
       },
       {
         arc: "Wano",
-        paceEpisode: "Wano 63 Forward",
+        paceEpisode: "Wano 63",
         chapters: [
           {
             from: "Ch.1014",
+            to: "1015"
+          }
+        ],
+        chaptersRaw: "Ch. 1014-1015",
+        opStart: 1034,
+        opEnd: 1036,
+        opEpisodesRaw: "Ep. 1034-1036",
+        lengthMinutes: 32.8
+      },
+      {
+        arc: "Wano",
+        paceEpisode: "Wano 64 Forward",
+        chapters: [
+          {
+            from: "Ch.1016",
             to: "1058"
           }
         ],
-        chaptersRaw: "Ch. 1014-1058",
-        opStart: 1034,
+        chaptersRaw: "Ch. 1016-1058",
+        opStart: 1037,
         opEnd: 1085,
-        opEpisodesRaw: "Ep. 1034-1085",
+        opEpisodesRaw: "Ep. 1037-1085",
         lengthMinutes: 0
       },
       {
