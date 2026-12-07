@@ -795,8 +795,8 @@
         ],
         chaptersRaw: "Ch. 117-118",
         opStart: 71,
-        opEnd: 72,
-        opEpisodesRaw: "Ep. 71-72",
+        opEnd: 73,
+        opEpisodesRaw: "Ep. 71-73",
         lengthMinutes: 27.8
       },
       {
