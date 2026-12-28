@@ -113,7 +113,7 @@
         paceEpisodeCount: 63
       },
       "Egghead (WIP)": {
-        paceEpisodeCount: 22
+        paceEpisodeCount: 23
       },
       Totals: {
         paceEpisodeCount: 0
@@ -3865,7 +3865,7 @@
         opStart: 528,
         opEnd: 529,
         opEpisodesRaw: "Ep. 528-529",
-        lengthMinutes: 28.7
+        lengthMinutes: 32.5
       },
       {
         arc: "Fishman Island",
@@ -7289,17 +7289,32 @@
       },
       {
         arc: "Egghead",
-        paceEpisode: "Egghead 23 Forward",
+        paceEpisode: "Egghead 23",
         chapters: [
           {
             from: "Ch.1097",
+            to: "1098"
+          }
+        ],
+        chaptersRaw: "Ch. 1097-1098",
+        opStart: 1131,
+        opEnd: 1132,
+        opEpisodesRaw: "Ep. 1131-1132",
+        lengthMinutes: 34.6
+      },
+      {
+        arc: "Egghead",
+        paceEpisode: "Egghead 24 Forward",
+        chapters: [
+          {
+            from: "Ch.1099",
             to: "1125"
           }
         ],
-        chaptersRaw: "Ch. 1097-1125",
-        opStart: 1131,
+        chaptersRaw: "Ch. 1099-1125",
+        opStart: 1133,
         opEnd: 1155,
-        opEpisodesRaw: "Ep. 1131\u20141155",
+        opEpisodesRaw: "Ep. 1133\u20141155",
         lengthMinutes: 0
       }
     ]
